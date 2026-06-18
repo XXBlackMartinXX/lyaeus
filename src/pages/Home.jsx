@@ -1,10 +1,12 @@
-import Hero from "../components/Hero.jsx";
+import CinematicVideoHero from "../components/CinematicVideoHero.jsx";
 import BrandIntro from "../components/BrandIntro.jsx";
-import FeaturedFragrances from "../components/FeaturedFragrances.jsx";
-import MythologySection from "../components/MythologySection.jsx";
-import EditorialImageBlock from "../components/EditorialImageBlock.jsx";
-import Craftsmanship from "../components/Craftsmanship.jsx";
-import RitualStory from "../components/RitualStory.jsx";
+import { EllipticalRevealSection } from "../components/EllipticalReveal.jsx";
+import BottleOrbitCarousel from "../components/BottleOrbitCarousel.jsx";
+import MissionStickyVideo from "../components/MissionStickyVideo.jsx";
+import PinnedTabbedShowcase from "../components/PinnedTabbedShowcase.jsx";
+import BentoCapabilitiesGrid from "../components/BentoCapabilitiesGrid.jsx";
+import AnimatedDarkStatsChart from "../components/AnimatedDarkStatsChart.jsx";
+import HorizontalVideoStoryRail from "../components/HorizontalVideoStoryRail.jsx";
 import NewsletterInvite from "../components/NewsletterInvite.jsx";
 import ScrollReveal from "../components/ScrollReveal.jsx";
 import { VineDivider } from "../components/Ornament.jsx";
@@ -13,63 +15,36 @@ import { Link } from "react-router-dom";
 export default function Home() {
   return (
     <>
-      <Hero />
+      {/* 1 */}
+      <CinematicVideoHero />
+
+      {/* 2 */}
       <BrandIntro />
-      <FeaturedFragrances />
-      <MythologySection />
 
-      {/* Editorial: collection-as-chapters teaser */}
-      <section className="bg-ink grain py-24 sm:py-32">
-        <div className="mx-auto max-w-editorial px-5 sm:px-8">
-          <EditorialImageBlock
-            eyebrow="The Collection · Chapters of the Revel"
-            title="Six offerings, read as one myth."
-            body={[
-              "The house is composed as a single story told in six registers — from the green hush of the grove to the wine-dark heart of the feast, to the grey smoke that ends it.",
-              "Each fragrance is a chapter. Worn together over a season, they trace the whole arc of the Bacchanal.",
-            ]}
-            src="/assets/painting-cherub-golden.jpg"
-            canvas="canvas-dusk"
-            shape="arch"
-            imageAlt="A cherub crowned in flowers, gazing upward — detail from a Bacchanal"
-          >
-            <Link
-              to="/collection"
-              className="inline-block mt-6 border border-gold/50 text-goldlight eyebrow px-8 py-4 hover:bg-gold/10 transition-colors duration-500"
-            >
-              Walk the Collection
-            </Link>
-          </EditorialImageBlock>
-        </div>
-      </section>
+      {/* 3 */}
+      <EllipticalRevealSection />
 
-      <Craftsmanship />
+      {/* 4 */}
+      <BottleOrbitCarousel />
 
-      {/* Visual editorial — marble / drapery detail strip */}
-      <section className="bg-ink grain pb-24 sm:pb-32">
-        <div className="mx-auto max-w-editorial px-5 sm:px-8">
-          <EditorialImageBlock
-            reverse
-            eyebrow="Editorial · The Material World"
-            title="Marble, drapery, and golden light."
-            body={[
-              "We treat the old masters as a moodboard, not a costume. The crack of aged varnish, the cool of carved stone, the blue of lapis drapery, the warmth of a single candle — these are the materials the fragrances are built to match.",
-            ]}
-            src="/assets/painting-marble-skin.jpg"
-            canvas="canvas-marble"
-            shape="medallion"
-            imageAlt="Marble-cool skin and drapery, an old-master detail"
-          />
-        </div>
-      </section>
+      {/* 5 */}
+      <MissionStickyVideo />
 
-      <RitualStory compact />
+      {/* 6 */}
+      <PinnedTabbedShowcase />
 
-      {/* Featured single offering — Liber spotlight, full-bleed wine canvas */}
+      {/* 7 */}
+      <BentoCapabilitiesGrid />
+
+      {/* 8 */}
+      <AnimatedDarkStatsChart />
+
+      {/* 9 */}
+      <HorizontalVideoStoryRail />
+
+      {/* 10 — Liber spotlight */}
       <section className="relative canvas-wine grain vignette overflow-hidden py-40 sm:py-52 text-center">
-        {/* Dark scrim for legibility */}
         <div className="absolute inset-0 bg-ink/50" />
-        {/* Gold inner frame */}
         <div
           className="pointer-events-none absolute inset-[28px] sm:inset-[44px] border border-gold/20"
           aria-hidden="true"
@@ -97,6 +72,7 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 11 */}
       <NewsletterInvite />
     </>
   );
